@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="criscodezer0 — AI Security · Agent Systems · Python / Go / TS">
+  <defs>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .dot-live {
+        animation: pulse 2.6s ease-in-out infinite;
+      }
+      .cursor-blink {
+        animation: blink 1.15s steps(1, end) infinite;
+      }
+    </style>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="1279" height="359" rx="16"/>
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0B0E"/>
+      <stop offset="55%" stop-color="#0C0F16"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 40) rotate(145) scale(640 340)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 185) rotate(12) scale(460 220)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="top-sheen" x1="120" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0" y1="120" x2="0" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B8C2D1"/>
+    </linearGradient>
+
+    <linearGradient id="accent-grad" x1="0" y1="120" x2="0" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <pattern id="micro-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2533" stroke-width="0.9"/>
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="62%" cy="48%" r="62%" fx="62%" fy="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="58%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </radialGradient>
+
+    <mask id="grid-mask">
+      <rect width="1280" height="360" fill="url(#grid-fade)"/>
+    </mask>
+
+    <linearGradient id="panel-bg" x1="808" y1="58" x2="1216" y2="302" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11151E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0D1017" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <filter id="panel-shadow" x="780" y="36" width="464" height="300" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background -->
+    <rect width="1280" height="360" fill="url(#bg-grad)"/>
+    <rect width="1280" height="360" fill="url(#micro-grid)" mask="url(#grid-mask)"/>
+    <rect width="1280" height="360" fill="url(#glow-indigo)"/>
+    <rect width="1280" height="360" fill="url(#glow-left)"/>
+
+    <!-- Subtle top sheen line -->
+    <line x1="120" y1="1" x2="1160" y2="1" stroke="url(#top-sheen)" stroke-width="1"/>
+
+    <!-- Subtle structural guide line -->
+    <line x1="68" y1="264" x2="740" y2="264" stroke="#1E2533" stroke-width="1" stroke-opacity="0.8"/>
+
+    <!-- Left column: Status pill -->
+    <rect x="68" y="64" width="314" height="28" rx="14" fill="#111622" stroke="#222B3B" stroke-width="1"/>
+    <circle cx="84" cy="78" r="4" fill="#34D399" class="dot-live"/>
+    <text x="98" y="82" fill="#94A3B8" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">OPEN SOURCE &#183; AI SECURITY &amp; SYSTEMS</text>
+
+    <!-- Left column: Hero wordmark -->
+    <text x="66" y="176" font-size="66" font-weight="700" letter-spacing="-2.4" class="sans">
+      <tspan fill="url(#title-grad)">criscodezer</tspan><tspan fill="url(#accent-grad)">0</tspan>
+    </text>
+
+    <!-- Left column: Tagline -->
+    <text x="68" y="222" font-size="19" font-weight="450" letter-spacing="-0.1" class="sans">
+      <tspan fill="#CBD5E1">AI Security</tspan>
+      <tspan fill="#475569" dx="8" dy="0">&#183;</tspan>
+      <tspan fill="#CBD5E1" dx="8">Agent Systems</tspan>
+      <tspan fill="#475569" dx="8">&#183;</tspan>
+      <tspan fill="#94A3B8" dx="8">Python / Go / TS</tspan>
+    </text>
+
+    <!-- Left column: Footer meta -->
+    <text x="68" y="295" font-size="12.5" letter-spacing="0.1" class="mono">
+      <tspan fill="#64748B">Infosec Undergrad</tspan>
+      <tspan fill="#334155" dx="8">/</tspan>
+      <tspan fill="#64748B" dx="8">Open-Source Contributor</tspan>
+      <tspan fill="#334155" dx="8">/</tspan>
+      <tspan fill="#94A3B8" dx="8">github.com/criscodezer0</tspan>
+    </text>
+
+    <!-- Right floating spec card -->
+    <g filter="url(#panel-shadow)">
+      <rect x="808" y="58" width="408" height="244" rx="12" fill="url(#panel-bg)" stroke="#232C3D" stroke-width="1"/>
+    </g>
+
+    <!-- Spec card header bar -->
+    <line x1="808" y1="98" x2="1216" y2="98" stroke="#1E2636" stroke-width="1"/>
+    <circle cx="830" cy="78" r="4.5" fill="#2B3447"/>
+    <circle cx="846" cy="78" r="4.5" fill="#2B3447"/>
+    <circle cx="862" cy="78" r="4.5" fill="#2B3447"/>
+    <text x="1196" y="82" text-anchor="end" fill="#64748B" font-size="11.5" letter-spacing="0.3" class="mono">profile.toml</text>
+
+    <!-- Spec card config rows -->
+    <g font-size="12.5" class="mono">
+      <text x="832" y="138" fill="#7DD3FC">focus</text>
+      <text x="896" y="138" fill="#64748B">=</text>
+      <text x="914" y="138"><tspan fill="#94A3B8">[</tspan><tspan fill="#A7F3D0">"ai-security"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#A7F3D0">"agents"</tspan><tspan fill="#94A3B8">]</tspan></text>
+
+      <text x="832" y="168" fill="#7DD3FC">stack</text>
+      <text x="896" y="168" fill="#64748B">=</text>
+      <text x="914" y="168"><tspan fill="#94A3B8">[</tspan><tspan fill="#A7F3D0">"python"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#A7F3D0">"go"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#A7F3D0">"ts"</tspan><tspan fill="#94A3B8">]</tspan></text>
+
+      <text x="832" y="198" fill="#7DD3FC">domains</text>
+      <text x="896" y="198" fill="#64748B">=</text>
+      <text x="914" y="198"><tspan fill="#94A3B8">[</tspan><tspan fill="#A7F3D0">"llm-redteam"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#A7F3D0">"mcp"</tspan><tspan fill="#94A3B8">]</tspan></text>
+
+      <text x="832" y="228" fill="#7DD3FC">repos</text>
+      <text x="896" y="228" fill="#64748B">=</text>
+      <text x="914" y="228"><tspan fill="#94A3B8">[</tspan><tspan fill="#C4B5FD">"garak"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"zerolog"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"mcp-go"</tspan><tspan fill="#94A3B8">]</tspan></text>
+
+      <text x="832" y="258" fill="#7DD3FC">status</text>
+      <text x="896" y="258" fill="#64748B">=</text>
+      <text x="914" y="258" fill="#34D399">"shipping"</text>
+      <rect x="998" y="246" width="7" height="14" rx="1" fill="#38BDF8" class="cursor-blink"/>
+    </g>
+
+    <!-- Subtle bottom-right corner badge inside spec card -->
+    <text x="1196" y="286" text-anchor="end" fill="#334155" font-size="10.5" letter-spacing="0.8" class="mono">VERIFIED · DCO</text>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="16" stroke="#1F2634" stroke-width="1"/>
+</svg>
