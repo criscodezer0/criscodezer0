@@ -21,6 +21,7 @@ Contributing bug fixes, security hardening, and performance improvements across 
 
 | Repository | PRs | Summary |
 | :--- | :--- | :--- |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#8702](https://github.com/MervinPraison/PraisonAI/pull/8702) | Emit `ON_ERROR` and `AFTER_AGENT` hooks on refused `start(stream=True)` turns (Python · AI Agents) |
 | [openqodex/openqodex](https://github.com/openqodex/openqodex) | [#593](https://github.com/openqodex/openqodex/pull/593) · [#615](https://github.com/openqodex/openqodex/pull/615) · [#616](https://github.com/openqodex/openqodex/pull/616) | 3 fixes shipped across `v0.30.0` & `v0.31.1` (secret-scan deadlines, verdict dedup, stale report cleanup) |
 
 #### Active PRs
@@ -29,7 +30,6 @@ Contributing bug fixes, security hardening, and performance improvements across 
 | :--- | :--- | :--- | :--- |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | [#2661](https://github.com/NVIDIA/garak/pull/2661) | LLM Security | Greedy decoding for HuggingFace zero-temperature runs (22/22 CI green) |
 | [rs/zerolog](https://github.com/rs/zerolog) | [#895](https://github.com/rs/zerolog/pull/895) | Go Performance | Eliminate 16 B/op interface boxing in `appendObject` (`0 allocs/op`) |
-| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#8702](https://github.com/MervinPraison/PraisonAI/pull/8702) | AI Agents | Emit `ON_ERROR` and `AFTER_AGENT` hooks on refused `start(stream=True)` turns |
 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [#1682](https://github.com/mark3labs/mcp-go/pull/1682) | MCP / Go | Bind task status notifications to unique session registration tokens |
 | [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | [#396](https://github.com/cisco-ai-defense/skill-scanner/pull/396) | AI Security | Duplicate archive entries, `.skill`/`.whl` routing, truncation findings |
 | [stacklok/toolhive](https://github.com/stacklok/toolhive) | [#7747](https://github.com/stacklok/toolhive/pull/7747) | MCP Security | Keep local `go://` build credentials out of images & symlink-safe `os.Root` |
